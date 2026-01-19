@@ -151,7 +151,7 @@ export default function MenuPage() {
                 const formData = new FormData();
                 formData.append("image", imageFile);
 
-                const res = await fetch("http://localhost:5000/api/menu/upload", {
+                const res = await fetch("https://qr-menu-production-a357.up.railway.app/api/menu/upload", {
                     method: "POST",
                     headers: {
                         Authorization: "Bearer " + token,
@@ -211,7 +211,7 @@ export default function MenuPage() {
                 const formData = new FormData();
                 formData.append("image", imageFile);
 
-                const res = await fetch("http://localhost:5000/api/menu/upload", {
+                const res = await fetch("https://qr-menu-production-a357.up.railway.app/api/menu/upload", {
                     method: "POST",
                     headers: {
                         Authorization: "Bearer " + token,

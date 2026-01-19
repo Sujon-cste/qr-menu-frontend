@@ -13,7 +13,7 @@ export default function PublicMenuPage() {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        fetch(`http://localhost:5000/api/public/menu/${slug}`)
+        fetch(`https://qr-menu-production-a357.up.railway.app/api/public/menu/${slug}`)
             .then((r) => r.json())
             .then((d) => {
                 setData(d);
