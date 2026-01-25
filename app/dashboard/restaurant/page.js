@@ -52,7 +52,7 @@ export default function RestaurantPage() {
                 const formData = new FormData();
                 formData.append("image", logoFile);
 
-                const res = await fetch("${process.env.NEXT_PUBLIC_API_URL}/api/menu/upload", {
+                const res = await fetch("${process.env.NEXT_PUBLIC_API_URL}/menu/upload", {
                     method: "POST",
                     headers: {
                         Authorization: "Bearer " + token,

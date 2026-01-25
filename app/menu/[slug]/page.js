@@ -13,7 +13,7 @@ export default function PublicMenuPage() {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/public/menu/${slug}`)
+        fetch(`${process.env.NEXT_PUBLIC_API_URL}/public/menu/${slug}`)
             .then((r) => r.json())
             .then((d) => {
                 setData(d);
