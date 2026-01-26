@@ -34,8 +34,8 @@ export default function QRPage() {
     }, [restaurant]);
     if (!restaurant) return <p>Loading...</p>;
 
-    const publicUrl = `http://localhost:3000/menu/${restaurant.slug}`;
-
+    // const publicUrl = `http://localhost:3000/menu/${restaurant.slug}`;
+    const publicUrl = `${process.env.NEXT_PUBLIC_APP_URL}/menu/${restaurant.slug}`;
     function downloadQR() {
         const canvas = document.getElementById("qr-canvas");
         const pngUrl = canvas
