@@ -151,7 +151,7 @@ export default function MenuPage() {
                 const formData = new FormData();
                 formData.append("image", imageFile);
 
-                const res = await fetch("${process.env.NEXT_PUBLIC_API_URL}/menu/upload", {
+                const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/menu/upload`, {
                     method: "POST",
                     headers: {
                         Authorization: "Bearer " + token,
@@ -211,7 +211,7 @@ export default function MenuPage() {
                 const formData = new FormData();
                 formData.append("image", imageFile);
 
-                const res = await fetch("${process.env.NEXT_PUBLIC_API_URL}/menu/upload", {
+                const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/menu/upload`, {
                     method: "POST",
                     headers: {
                         Authorization: "Bearer " + token,
